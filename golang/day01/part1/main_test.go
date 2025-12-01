@@ -9,7 +9,7 @@ import (
 )
 
 func TestSolve(t *testing.T) {
-	b, err := os.ReadFile("./input/small.txt")
+	b, err := os.ReadFile("../input/small.txt")
 	if err != nil {
 		log.Fatal(err.Error())
 	}

@@ -8,14 +8,14 @@ import (
 	"github.com/stretchr/testify/assert"
 )
 
-func TestSolve(t *testing.T) {
+func TestPart2(t *testing.T) {
 	b, err := os.ReadFile("../input/small.txt")
 	if err != nil {
 		log.Fatal(err)
 	}
 
 	expected := -1
-	actual := Solve(string(b))
+	actual := Solution(string(b))
 
 	assert.Equal(t, expected, actual)
 }

@@ -1,5 +1,7 @@
 package part1
 
-func Solution(input string) int {
+import "io"
+
+func Solution(reader io.Reader) int {
 	return 0
 }

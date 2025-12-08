@@ -9,13 +9,13 @@ import (
 )
 
 func TestPart2(t *testing.T) {
-	b, err := os.ReadFile("../input/small.txt")
+	f, err := os.Open("../input/small.txt")
 	if err != nil {
 		log.Fatal(err)
 	}
 
 	expected := -1
-	actual := Solution(string(b))
+	actual := Solution(f)
 
 	assert.Equal(t, expected, actual)
 }
